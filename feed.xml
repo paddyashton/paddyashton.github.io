@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>The World of Axalar</title>
+    <link href="https://paddyashton.github,io/feed.xml" rel="self" />
+    <link href="https://paddyashton.github,io" />
+    <updated>2026-12-12T12:59:36+00:00</updated>
+    <author>
+        <name>Matthew Shilvock</name>
+    </author>
+    <id>https://paddyashton.github,io</id>
+
+    <entry>
+        <title>Test</title>
+        <author>
+            <name>Matthew Shilvock</name>
+        </author>
+        <link href="https://paddyashton.github,io/test/"/>
+        <id>https://paddyashton.github,io/test/</id>
+
+        <updated>2026-12-12T12:59:36+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Test test test
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Test test test</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
